@@ -1,0 +1,16 @@
+package com.assignment.project2;
+
+import java.util.Scanner;
+
+public class MobileReacharge {
+	
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println();
+	}
+
+}
+wrt to read name and age of the person print the name repeatedly  based on the age 
+//wp to read the char from user name if the chr is uper case print is lower case and if it is lower case then print uper case if it is special chr print asqui valuse

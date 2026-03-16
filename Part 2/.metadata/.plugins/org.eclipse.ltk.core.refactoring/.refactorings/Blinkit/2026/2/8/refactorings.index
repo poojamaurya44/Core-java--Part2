@@ -1,0 +1,18 @@
+1771352379220	Delete element
+1771352591342	Rename package 'src.com.amazon.delivery'
+1771352606658	Delete element
+1771352641851	Rename package 'src.com.amazon.product'
+1771352677893	Rename package 'src.com.amazon.order'
+1771352704222	Rename package 'src.com.amazon.payment'
+1771352761471	Delete element
+1771352802063	Copy compilation unit
+1771352836494	Copy compilation unit
+1771352849326	Copy compilation unit
+1771352863328	Copy compilation unit
+1771352882755	Rename type 'User2'
+1771352926670	Rename type 'Product'
+1771352949411	Rename type 'Wishlist'
+1771352987473	Rename type 'DebitCard'
+1771353030340	Rename type 'OrderTracking'
+1771353072779	Rename type 'Courier'
+1771353093119	Rename type 'Shipment'

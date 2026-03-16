@@ -1,0 +1,64 @@
+package com.assignment.project1;
+
+import java.util.Scanner;
+
+public class ATM {
+
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Welcome to Gurugram Bank ATM");
+		System.out.println("Please Insert your card");
+		System.out.println("  ");
+		System.out.println("Please Select Transaction Type");
+		System.out.println("     ");
+		System.out.println("Enter 1 for Withdraw Cash");
+		System.out.println("Enter 2 for Deposit Cash");
+		System.out.println("Enter 3 for Balance Enquiry");
+		System.out.println("Enter 0 for Exit");
+		
+		
+		int cash = sc.nextInt();
+		
+		switch (cash) {
+		
+		case 1:
+			 System.out.println("Enter Withdraw Cash");
+			 amount(sc);
+			 break;
+		 
+		case 2:
+			 System.out.println("Deposit Cash");
+			 amount(sc);
+			 break; 
+		     
+		case 3:
+			 System.out.println("Balance Enquiry");
+			 amount(sc);
+			 break;     
+		
+		case 4:
+			 System.out.println("Exit");
+		     break;
+		     
+		default:
+            System.out.println("Invalid Number");
+		     
+		}
+	}
+	
+	  public static void  amount(Scanner sc) 
+	  {
+		  int money = sc.nextInt();
+		  
+		  if (money>0)
+		  {
+			  System.out.println ("you have entered:  " + money);
+			  System.out.println ("Press 1 to confirm");
+			  
+		  }
+		  
+		  
+	  }
+  }

@@ -1,0 +1,25 @@
+package com.assignment.project1;
+
+import java.util.Scanner;
+
+public class PersonAge {
+	
+	public static void main(String[] args) 
+	 {
+		Scanner sc = new Scanner (System.in);
+		
+		System.out.print("User Name:");
+		String user_name = sc.nextLine();
+		
+		System.out.print("Age:");
+		int Age = sc.nextInt();
+		
+		for(int a = 1; a<22 ; a++) 
+		{ 
+		   System.out.println (user_name );
+		}
+		
+ }
+}
+//wrt to read name and age of the person print the name repeatedly  based on the age 
+//read the chr from the user check the char in uppper case or lower case or special char or digit char

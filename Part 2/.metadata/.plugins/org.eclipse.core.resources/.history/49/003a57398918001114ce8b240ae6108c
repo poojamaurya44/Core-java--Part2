@@ -1,0 +1,11 @@
+package com.cal.prog;
+
+import com.addition.prog.Addition;
+import com.subtraction.prog.Subtraction;
+import com.multiplication.prog.Product;
+import com.division.prog.Division;
+import com.extra.prog.Extra;
+
+public class SmartCal {
+
+}

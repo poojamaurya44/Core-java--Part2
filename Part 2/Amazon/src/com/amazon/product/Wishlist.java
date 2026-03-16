@@ -1,0 +1,10 @@
+package com.amazon.product;
+
+public class Wishlist {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

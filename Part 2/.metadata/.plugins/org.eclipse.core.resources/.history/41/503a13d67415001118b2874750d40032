@@ -1,0 +1,130 @@
+package com.assignment.project1;
+
+import java.util.Scanner;
+
+public class ATM {
+
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Welcome to Gurugram Bank ATM");
+		System.out.println("   Please Insert your card  ");
+		System.out.println(" --------------------------- ");
+		System.out.println("Please Select Transaction Type");
+		System.out.println("     ");
+		System.out.println("Enter 1 for Withdraw Cash");
+		System.out.println("Enter 2 for Deposit Cash");
+		System.out.println("Enter 3 for Balance Enquiry");
+		System.out.println("Enter 0 for Exit");
+		
+		
+		int cash = sc.nextInt();
+		
+		switch (cash) {
+		
+		case 1:
+			 System.out.println("Enter Withdraw Cash");
+			 withdraw(sc);
+			 break;
+		 
+		case 2:
+			 System.out.println("Enter Deposit Cash");
+			 deposit(sc);
+			 break; 
+		     
+		case 3:
+			 System.out.println("Balance Enquiry");
+			 System.out.println("Your Current Balance is: 50000");
+			 break;     
+		
+		case 0:
+			 System.out.println("Thank you for using ATM");
+		     break;
+		     
+		default:
+            System.out.println("Invalid Number");
+		     
+		}
+	}
+	
+	  public static void  withdraw(Scanner sc) 
+	  {
+		  int money = sc.nextInt();
+		  
+		  if (money>0)
+		  {
+			  System.out.println ("you have entered:  " + money);
+			  System.out.println ("Press 1 to confirm");
+			  System.out.println ("Press 2 to cancle");
+		  }
+		 
+		  
+		  
+		  int verify = sc.nextInt();
+		  
+		  switch (verify)
+		  {
+		    case 1:
+		    { 
+		    	System.out.println ("please Enter your 4-Digit PIN to Confirm Transaction");
+		    
+		    	int originalPin = 1234;
+		    	int attempts = 0;
+		    	boolean isVerified = false; 
+		    
+		        while (attempts <3 )
+		        {
+		        	int enterPin = sc.nextInt();
+		        	
+		        	if(enterPin == originalPin)
+		        	{
+		        		System.out.println("PIN Verified Successfully");
+		    			System.out.println("Transaction Successful");
+		    			isVerified = true;
+		    			break;	
+		        		
+		        	}
+		        	else
+		        	{
+		        		attempts++;
+		    			System.out.println("Incorrect PIN");
+		    			
+		    			if(attempts < 3)
+		    			{
+		    			 System.out.println("Try Again");	
+		    			}
+		            }
+		        	
+		         }
+		        
+		    
+		    }
+		  break;
+		  
+		  case 2:
+		    {
+		        System.out.println("Transaction Cancelled. Thank you!");
+		    } 
+		  break;
+		  
+	     default:
+          System.out.println("Invalid Option");
+          break;
+     }
+	}
+  
+   public static void  deposit(Scanner sc)
+   {
+	   int money = sc.nextInt();
+		  
+		  if (money>0)
+		  {
+			  System.out.println ("you have entered:  " + money);
+			  System.out.println ("Press 1 to confirm");
+			  System.out.println ("Press 2 to cancle");
+		  }
+   
+   }
+ }
+
